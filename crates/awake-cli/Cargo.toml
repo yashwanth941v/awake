@@ -1,0 +1,13 @@
+[package]
+name = "awake-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "awake"
+path = "src/main.rs"
+
+[dependencies]
+awake-core = { path = "../awake-core" }
+libc = "0.2"
