@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/awake-core",
+    "crates/awake-cli",
+    "crates/awake-guard",
+    "crates/awake-app",
+]
+
+[workspace.package]
+version = "1.0.1"
+edition = "2024"
+license = "GPL-3.0-only"
+
+[profile.release]
+opt-level = "z"
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
+panic = "abort"

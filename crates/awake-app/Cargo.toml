@@ -1,0 +1,83 @@
+[package]
+name = "awake-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "awake-app"
+path = "src/main.rs"
+
+[dependencies]
+awake-core = { path = "../awake-core" }
+libc = "0.2"
+objc2 = "0.6"
+block2 = "0.6"
+objc2-core-foundation = "0.3"
+objc2-foundation = { version = "0.3", default-features = false, features = [
+    "std",
+    "NSArray",
+    "NSAttributedString",
+    "NSBundle",
+    "NSData",
+    "NSDate",
+    "NSDictionary",
+    "NSGeometry",
+    "NSNotification",
+    "NSObjCRuntime",
+    "NSObject",
+    "NSProcessInfo",
+    "NSRunLoop",
+    "NSString",
+    "NSTimer",
+    "NSURL",
+    "NSUserDefaults",
+    "NSValue",
+] }
+objc2-app-kit = { version = "0.3", default-features = false, features = [
+    "std",
+    "block2",
+    "NSAccessibility",
+    "NSAccessibilityProtocols",
+    "NSAnimationContext",
+    "NSAppearance",
+    "NSApplication",
+    "NSAttributedString",
+    "NSBox",
+    "NSButton",
+    "NSButtonCell",
+    "NSCell",
+    "NSColor",
+    "NSControl",
+    "NSEvent",
+    "NSFont",
+    "NSFontDescriptor",
+    "NSGraphics",
+    "NSGraphicsContext",
+    "NSImage",
+    "NSImageView",
+    "NSLayoutAnchor",
+    "NSLayoutConstraint",
+    "NSMenu",
+    "NSMenuItem",
+    "NSPopUpButton",
+    "NSPopover",
+    "NSProgressIndicator",
+    "NSResponder",
+    "NSRunningApplication",
+    "NSScreen",
+    "NSSegmentedControl",
+    "NSStackView",
+    "NSStatusBar",
+    "NSStatusBarButton",
+    "NSStatusItem",
+    "NSSwitch",
+    "NSText",
+    "NSTextField",
+    "NSUserInterfaceLayout",
+    "NSView",
+    "NSViewController",
+    "NSWindow",
+    "NSWorkspace",
+    "objc2-core-foundation",
+] }
